@@ -1,27 +1,27 @@
 function Navbar() {
     return (
-        <header>
+        <div className="header_section">
             <nav className="navbar container">
-                <h2 className="logo">Feane</h2>
-
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Menu</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Book Table</a></li>
+                <a href="#" className="logo">Feane</a>
+                <ul className="nav_links">
+                    <li><a href="#" className="active">HOME</a></li>
+                    <li><a href="#">MENU</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">BOOK TABLE</a></li>
                 </ul>
-
-                <div className="icons">
-                    <i className="fa-solid fa-user"></i>
-                    <i className="fa-solid fa-cart-shopping"></i>
-                    <i className="fa-solid fa-magnifying-glass"></i>
-                    <div className="btn">
-                        <button>Order Online</button>
-                    </div>
+                <div className="user_option">
+                    <a href="#"><i className="fa fa-user"></i></a>
+                    <a href="#"><i className="fa fa-shopping-cart"></i></a>
+                    <form className="form-inline">
+                        <button className="search_btn" type="submit">
+                            <i className="fa fa-search"></i>
+                        </button>
+                    </form>
+                    <a href="#" className="order_online">Order Online</a>
                 </div>
             </nav>
-        </header>
-    )
+        </div>
+    );
 }
 
 export default Navbar;

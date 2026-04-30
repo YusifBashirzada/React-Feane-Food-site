@@ -1,35 +1,39 @@
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
+import { Navigation, Autoplay, Pagination } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/navigation";
+import "swiper/css/pagination";
 
 function Hero() {
     return (
-        <Swiper
-            modules={[Navigation]}
-            navigation
-            loop={true}
-            className="heroSwiper"
-        >
-            <SwiperSlide>
-                <div className="slide slide1">
-                    <h1>Burger Menu</h1>
-                </div>
-            </SwiperSlide>
-
-            <SwiperSlide>
-                <div className="slide slide2">
-                    <h1>Pizza Menu</h1>
-                </div>
-            </SwiperSlide>
-
-            <SwiperSlide>
-                <div className="slide slide3">
-                    <h1>Fries Menu</h1>
-                </div>
-            </SwiperSlide>
-        </Swiper>
+        <section className="hero_area">
+            <div className="bg-box">
+                <img src="/img/hero-bg.jpg" alt="" />
+            </div>
+            <Swiper
+                modules={[Pagination, Autoplay]}
+                pagination={{ clickable: true }}
+                autoplay={{ delay: 5000 }}
+                loop={true}
+                className="heroSwiper"
+            >
+                <SwiperSlide>
+                    <div className="container">
+                        <div className="hero_detail">
+                            <h1>Fast Food Restaurant</h1>
+                            <p>
+                                Doloremque, itaque aperiam facilis rerum, commodi, est cuit
+                                libero inventore distinctio ratione cumque esse.
+                            </p>
+                            <div className="btn-box">
+                                <a href="#" className="btn1">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </SwiperSlide>
+            </Swiper>
+        </section>
     );
 }
 
